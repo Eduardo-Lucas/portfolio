@@ -442,4 +442,4 @@ So pick a small project, like a billing API, a to-do service or a webhook receiv
 
 ---
 
-*What would you add to this list? Let me know on [LinkedIn or Instagram — @eduardolucas.dev](https://eduardo-lucas-dev.com).*
+*What would you add to this list? Let me know on [LinkedIn](https://www.linkedin.com/in/eduardolucas40/) or on [Instagram](https://www.instagram.com/eduardolucas.dev/).*
