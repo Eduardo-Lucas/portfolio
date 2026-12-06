@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="road" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0A0F1E"/>
+  <!-- subtle grid -->
+  <g stroke="#00D4FF" stroke-opacity="0.05">
+    <path d="M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600"/>
+    <path d="M100 0V900M200 0V900M300 0V900M400 0V900M500 0V900M600 0V900M700 0V900M800 0V900M900 0V900M1000 0V900M1100 0V900M1200 0V900M1300 0V900M1400 0V900M1500 0V900"/>
+  </g>
+
+  <!-- header -->
+  <g font-family="DejaVu Sans Mono, monospace" font-size="30">
+    <text x="120" y="150" fill="#00D4FF">$ <tspan fill="#E6EDF5">roadmap --topic ai-engineering --cost 0</tspan></text>
+    <text x="120" y="200" fill="#7F8AA3"># 6 free YouTube videos, in order. each one sets up the next.</text>
+  </g>
+
+  <!-- the road -->
+  <path d="M230 400 C345 400 345 600 460 600 S575 400 690 400 S805 600 920 600 S1035 400 1150 400 S1265 600 1380 600"
+        fill="none" stroke="url(#road)" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22" opacity="0.9"/>
+
+  <!-- stations -->
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+    <g>
+      <circle cx="230" cy="400" r="50" fill="#111A2E" stroke="#00D4FF" stroke-width="4"/>
+      <path d="M218 380 L248 400 L218 420 Z" fill="#00D4FF"/>
+      <text x="230" y="310" font-size="34" font-weight="bold" fill="#E6EDF5">1 · Python</text>
+      <text x="230" y="275" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">the language</text>
+    </g>
+    <g>
+      <circle cx="460" cy="600" r="50" fill="#111A2E" stroke="#1FB8FA" stroke-width="4"/>
+      <path d="M448 580 L478 600 L448 620 Z" fill="#1FB8FA"/>
+      <text x="460" y="700" font-size="34" font-weight="bold" fill="#E6EDF5">2 · FastAPI</text>
+      <text x="460" y="735" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">the API</text>
+    </g>
+    <g>
+      <circle cx="690" cy="400" r="50" fill="#111A2E" stroke="#3E9CF5" stroke-width="4"/>
+      <path d="M678 380 L708 400 L678 420 Z" fill="#3E9CF5"/>
+      <text x="690" y="310" font-size="34" font-weight="bold" fill="#E6EDF5">3 · LLMs</text>
+      <text x="690" y="275" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">the mental model</text>
+    </g>
+    <g>
+      <circle cx="920" cy="600" r="50" fill="#111A2E" stroke="#5D80F1" stroke-width="4"/>
+      <path d="M908 580 L938 600 L908 620 Z" fill="#5D80F1"/>
+      <text x="920" y="700" font-size="34" font-weight="bold" fill="#E6EDF5">4 · RAG</text>
+      <text x="920" y="735" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">your own data</text>
+    </g>
+    <g>
+      <circle cx="1150" cy="400" r="50" fill="#111A2E" stroke="#7C64EE" stroke-width="4"/>
+      <path d="M1138 380 L1168 400 L1138 420 Z" fill="#7C64EE"/>
+      <text x="1150" y="310" font-size="34" font-weight="bold" fill="#E6EDF5">5 · Agents</text>
+      <text x="1150" y="275" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">tools + loops</text>
+    </g>
+    <g>
+      <circle cx="1380" cy="600" r="50" fill="#111A2E" stroke="#7C3AED" stroke-width="4"/>
+      <path d="M1368 580 L1398 600 L1368 620 Z" fill="#9F6BFF"/>
+      <text x="1380" y="700" font-size="34" font-weight="bold" fill="#E6EDF5">6 · LLMOps</text>
+      <text x="1380" y="735" font-size="22" fill="#7F8AA3" font-family="DejaVu Sans Mono, monospace">production</text>
+    </g>
+  </g>
+
+  <text x="120" y="855" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="34" fill="#E6EDF5">AI Engineering Roadmap: <tspan fill="#00D4FF">6 free YouTube videos</tspan></text>
+  <text x="1480" y="855" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#7F8AA3">@eduardolucas.dev</text>
+</svg>
