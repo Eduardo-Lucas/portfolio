@@ -71,7 +71,7 @@ export default function RootLayout({
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.add('light');}catch(e){}})();(function(){try{var n=new Date(),s=new Date('2026-06-11'),e=new Date('2026-07-20');if(n>=s&&n<e)document.documentElement.classList.add('copa');}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.add('light');}catch(e){}})();(function(){try{var n=new Date(),s=new Date('2026-06-11'),e=new Date('2026-07-20');if(n>=s&&n<e)document.documentElement.classList.add('copa');}catch(e){}})();(function(){try{var n=new Date(),m=n.getMonth(),d=n.getDate();if((m===11&&d>=20)||(m===0&&d<=6))document.documentElement.classList.add('festas');}catch(e){}})();`,
           }}
         />
       </head>

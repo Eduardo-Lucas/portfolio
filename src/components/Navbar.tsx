@@ -18,10 +18,17 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [isCopa, setIsCopa] = useState(false);
+  const [festasEmoji, setFestasEmoji] = useState<string | null>(null);
   const pathname = usePathname();
 
   useEffect(() => {
     setIsCopa(document.documentElement.classList.contains("copa"));
+    if (document.documentElement.classList.contains("festas")) {
+      // Christmas tree up to Dec 25, fireworks from then until Jan 6.
+      const now = new Date();
+      const christmas = now.getMonth() === 11 && now.getDate() <= 25;
+      setFestasEmoji(christmas ? "🎄" : "🎆");
+    }
   }, []);
 
   useEffect(() => {
@@ -53,6 +60,9 @@ export default function Navbar() {
           </span>
           {isCopa && (
             <span className="text-xl animate-float" title="Copa 2026 🇧🇷">🇧🇷</span>
+          )}
+          {festasEmoji && (
+            <span className="text-xl animate-float" title="Boas festas!">{festasEmoji}</span>
           )}
         </Link>
 
