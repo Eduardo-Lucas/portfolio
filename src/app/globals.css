@@ -332,6 +332,20 @@ html.light .blog-content pre code {
     border-bottom: 1px solid var(--color-border);
     vertical-align: top;
   }
+  & img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+  }
+  /* Two or more images in one paragraph (consecutive lines in the
+     markdown) sit side by side: keeps portrait photos from towering. */
+  & p:has(> img + img) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+  }
+
   & tbody tr:last-child td { border-bottom: none; }
   & tbody tr:nth-child(even) { background: var(--color-surface); }
   & td code { white-space: nowrap; }
