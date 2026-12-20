@@ -7,15 +7,25 @@ import remarkHtml from "remark-html";
 
 const CONTENT_DIR = path.join(process.cwd(), "src/content/blog");
 
-// The System Design series is scheduled weekly through 2027-02-21, so a plain
-// "newest first" sort currently surfaces those future-dated posts above ones
-// that feel current. Sorting ascending keeps the reading order sane until
-// real time catches up — flip this back to "desc" once it does.
-const BLOG_SORT_ORDER: "asc" | "desc" = "asc";
+// Posts are sorted newest first, and posts dated in the future stay hidden
+// until their day (in Brazil time). Pages that list posts set
+// `export const revalidate`, so a scheduled post shows up on its date
+// without a new deploy.
+const SITE_TIME_ZONE = "America/Sao_Paulo";
+
+function today(): string {
+  // en-CA formats as YYYY-MM-DD, the same shape as the frontmatter dates.
+  return new Intl.DateTimeFormat("en-CA", { timeZone: SITE_TIME_ZONE }).format(
+    new Date(),
+  );
+}
+
+export function isPublished(date: string): boolean {
+  return date <= today();
+}
 
 function compareByDate(a: { date: string }, b: { date: string }): number {
-  const ascending = a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
-  return BLOG_SORT_ORDER === "asc" ? ascending : -ascending;
+  return a.date < b.date ? 1 : a.date > b.date ? -1 : 0;
 }
 
 export interface BlogPost {
@@ -85,13 +95,13 @@ export async function getAllPosts(): Promise<BlogPostMeta[]> {
     };
   });
 
-  return posts.sort(compareByDate);
+  return posts.filter((p) => isPublished(p.date)).sort(compareByDate);
 }
 
 export async function getSearchIndex(): Promise<SearchIndexEntry[]> {
   const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".md"));
 
-  return files.map((file) => {
+  const entries = files.map((file) => {
     const slug = file.replace(/\.md$/, "");
     const raw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
     const { data, content } = matter(raw);
@@ -105,6 +115,8 @@ export async function getSearchIndex(): Promise<SearchIndexEntry[]> {
       content: markdownToPlainText(content),
     };
   });
+
+  return entries.filter((e) => isPublished(e.date)).sort(compareByDate);
 }
 
 export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
@@ -113,6 +125,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
 
   const raw = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(raw);
+  if (!isPublished(data.date as string)) return null;
   const html = await markdownToHtml(content);
 
   return {

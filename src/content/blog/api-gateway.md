@@ -1,7 +1,7 @@
 ---
 title: "API Gateway: The Front Door to Your Backend"
 excerpt: "An API Gateway centralizes routing, auth, and rate limiting that would otherwise be duplicated across every service and client — at the cost of becoming a critical path you now have to run with real rigor."
-date: "2027-01-10"
+date: "2027-01-17"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "APIs", "Microservices"]
 ---

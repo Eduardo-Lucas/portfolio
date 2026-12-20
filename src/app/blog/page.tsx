@@ -5,6 +5,9 @@ import PostCard from "@/components/PostCard";
 import { getAllPosts } from "@/lib/blog";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 export const metadata = {
   title: "Blog – Eduardo Lucas",
   description: "Articles on Python, Django, data architecture, and enterprise software by Eduardo Lucas.",

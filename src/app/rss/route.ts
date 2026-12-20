@@ -1,6 +1,9 @@
 import { getAllPosts } from "@/lib/blog";
 import { NextResponse } from "next/server";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 const BASE_URL = "https://www.eduardo-lucas-dev.com";
 
 export async function GET() {

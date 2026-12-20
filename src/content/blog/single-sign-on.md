@@ -1,7 +1,7 @@
 ---
 title: "Single Sign-On: One Login, Many Doors"
 excerpt: "SSO works by moving trust, not passwords — an identity provider authenticates once, and every downstream application just verifies a signed assertion instead of checking a password itself."
-date: "2027-01-24"
+date: "2027-01-31"
 readTime: "5 min read"
 tags: ["System Design", "Expert", "Security"]
 ---

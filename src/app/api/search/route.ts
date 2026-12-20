@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { getSearchIndex } from "@/lib/blog";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 export const dynamic = "force-static";
 
 export async function GET() {

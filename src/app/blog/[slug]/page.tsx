@@ -5,6 +5,9 @@ import { Calendar, Clock, ArrowLeft, Tag, ExternalLink } from "lucide-react";
 import LinkedInIcon from "@/components/LinkedInIcon";
 import GitHubIcon from "@/components/GitHubIcon";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 export async function generateStaticParams() {
   const posts = await getAllPosts();
   return posts.map((p) => ({ slug: p.slug }));

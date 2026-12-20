@@ -1,7 +1,7 @@
 ---
 title: "Consistent Hashing"
 excerpt: "Plain modulo hashing remaps almost every key when a node joins or leaves a cluster; consistent hashing turns that into a local event by remapping only the share of keys that actually needs to move."
-date: "2027-02-14"
+date: "2027-02-21"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "Distributed Systems"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Symmetric and Asymmetric Encryption"
 excerpt: "Symmetric encryption is fast but can't solve key distribution on its own; asymmetric encryption solves distribution but is too slow for bulk data — real systems, from TLS on down, use both together."
-date: "2027-02-07"
+date: "2027-02-14"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "Security"]
 ---

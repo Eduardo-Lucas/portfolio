@@ -1,7 +1,7 @@
 ---
 title: "Rate Limiting: How Systems Protect Themselves From Their Own Popularity"
 excerpt: "Rate limiting is a policy enforced through an algorithm — token bucket, sliding window, leaky bucket — and the one you pick determines which kind of unfairness your system tolerates under load."
-date: "2027-01-17"
+date: "2027-01-24"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "Reliability"]
 ---

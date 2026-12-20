@@ -8,6 +8,9 @@ import { skillGroups } from "@/data/skills";
 import { experience } from "@/data/experience";
 import { ArrowRight, MapPin, Calendar, Clock } from "lucide-react";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 export default async function HomePage() {
   const featuredPosts = (await getAllPosts()).slice(0, 3);
   const currentRoles = experience.filter((e) => e.current);

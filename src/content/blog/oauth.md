@@ -1,7 +1,7 @@
 ---
 title: "OAuth: Letting Apps Act on Your Behalf Without Handing Over Your Password"
 excerpt: "OAuth's real contribution is replacing 'share your credentials' with a scoped, revocable, time-limited token — here's how the authorization code flow, refresh tokens, and PKCE fit together."
-date: "2027-01-31"
+date: "2027-02-07"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "Security"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Service Mesh: Who's Watching Your Microservices Talk to Each Other?"
 excerpt: "A service mesh moves retries, encryption, and observability out of application code and into a dedicated infrastructure layer — a tool that earns its keep at a specific scale, not a default choice."
-date: "2027-01-03"
+date: "2027-01-10"
 readTime: "3 min read"
 tags: ["System Design", "Expert", "Microservices"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "REST, GraphQL, and gRPC: Three Ways to Ask for Data"
 excerpt: "REST, GraphQL, and gRPC solve different problems rather than compete for the same one — knowing how each actually works under the hood is what lets you pick the right one instead of the familiar one."
-date: "2026-12-20"
+date: "2026-12-27"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "APIs"]
 ---

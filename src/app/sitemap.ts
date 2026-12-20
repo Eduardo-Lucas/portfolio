@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
 
+// Re-render hourly so posts scheduled for a future date appear on their day.
+export const revalidate = 3600;
+
 const BASE_URL = "https://www.eduardo-lucas-dev.com";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

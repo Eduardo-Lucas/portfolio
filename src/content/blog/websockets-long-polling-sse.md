@@ -1,7 +1,7 @@
 ---
 title: "WebSockets, Long Polling, and Server-Sent Events"
 excerpt: "Real-time features fail in production more often from picking the wrong transport than from bad code — here's how long polling, SSE, and WebSockets actually trade off, and how to choose before the incident, not after."
-date: "2026-12-27"
+date: "2027-01-03"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "APIs", "Real-Time"]
 ---

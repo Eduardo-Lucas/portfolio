@@ -1,7 +1,7 @@
 ---
 title: "Concurrency Control and Locks: Keeping Shared State Sane"
 excerpt: "Race conditions are invisible until load arrives — locks and optimistic concurrency control are the two answers to the same question: who gets to touch shared state first, and what happens when two actors collide."
-date: "2027-02-21"
+date: "2027-02-28"
 readTime: "4 min read"
 tags: ["System Design", "Expert", "Distributed Systems"]
 ---
